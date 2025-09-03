@@ -1,0 +1,358 @@
+---
+title: "LLMs for Trainers"
+subtitle: "Can we make trainings more creative and more effective - while simplifying our lives?"
+author: "Dr Lukas Wallrich"
+format:
+  revealjs:
+    slide-number: true
+    incremental: false
+    code-overflow: wrap
+    hash: true
+    footer: ""
+    logo: logo.png
+    theme: night
+    embed-resources: true
+    output-file: index
+
+---
+
+# Welcome!
+
+Slides are licenced as CC-BY 4.0.
+
+<https://digital-research.academy>
+
+## Agenda
+
+-   **10:00 – 10:10** Intro & Experiences
+-   **10:10 – 10:25** Quick intro to LLMs & prompting principles
+-   **10:25 – 10:55** Activity 1: Designing a session with AI
+-   **10:55 – 11:05** Break
+-   **11:05 – 11:30** Activity 2: AI feedback on training materials
+-   **11:30 – 11:45** Discussion: Risks, further options & wrap-up
+
+# Where are we on this?
+
+## Speed networking
+
+:::: columns
+::: {.column width="60%"}
+::: {style="font-size:0.8em"}
+-   Everyone has 1 of 3 questions
+-   Mingle to collect answers
+-   Get into groups to synthesize answers
+
+::: fragment
+1.  **What are your positive experiences with using LLMs (e.g., ChatGPT, Gemini, Claude)?**
+2.  **What are your concerns or negative experiences with using LLMs?**
+3.  **What would you like to learn or explore regarding LLMs (not just in this training)?**
+:::
+:::
+:::
+::: {.column width="40%"}
+
+![](images/speed-networking.png)
+:::
+::::
+
+# What are LLMs?
+
+## Basic next-word-prediction
+
+![Credit: Dr Ilona Lipp](images/clipboard-164421159.png)
+
+## More is now happening under the hood
+
+::::: columns
+::: {.column width="50%"}
+
+::: fragment
+**Thinking**
+
+Models generate step-by-step reasoning internally before answering. Reduces the problem that models can't edit previously generated text.
+
+![](images/clipboard-1404776210.png)
+:::
+:::
+::: {.column width="50%"}
+::: fragment
+
+**Research**
+
+Models search the internet and/or provided sources and essentially use them as part of the prompt.
+
+![](images/clipboard-2974789047.png){width="300"}
+:::
+:::
+:::::
+
+## There are great closed/paid and open/free models
+
+:::::::: columns
+:::: {.column width="50%"}
+::: fragment
+**My top closed models**
+
+1.  ChatGPT (OpenAI) - <https://chatgpt.com>
+2.  Gemini (Google) - <https://gemini.google.com>
+3.  Claude (Anthropic) - <https://claude.ai>
+
+(all with free & paid tiers)
+:::
+::::
+
+:::: {.column width="50%"}
+::: fragment
+**My top open models**
+
+1.  GLM 4.5 (Zhiphu AI) - <https://chat.z.ai>
+2.  Deepseek - <https://chat.deepseek.com>
+3.  Le Chat (Mistral) - <https://chat.mistral.ai/chat>
+
+(all *could* be run on institutional servers)
+:::
+::::
+
+::: fragment
+*All of them are interfaces* to underlying models that can also be accessed through code.
+:::
+::::::::
+
+# How to work with LLMs?
+
+## Treat it as *co*-intelligence
+
+:::::: columns
+::: {.column width="20%"}
+![](images/cointelligence.jpg)
+
+:::
+
+:::: {.column width="80%"}
+::: incremental
+::: {style="font-size:0.9em"}
+-   *Four rules*
+    1.  Always invite AI to the table: experiment
+    2.  Keep human (expert) judgement central
+    3.  Guide it with clear personas/contexts
+    4.  Today's AI is the worst you will ever encounter
+-   The *jagged frontier*
+    -   AI is great at some things, poor at others.
+    -   Rarely clear what to expect before we try
+:::
+:::
+::::
+::::::
+
+## Consider some prompting/usage principles
+
+::: incremental
+-   Give context (and use memory)
+-   Iterate (refine) & *chat* (co-design)\
+-   Ask for multiple (divergent) options\
+-   Use personas (incl. De Bono's thinking hats)\
+-   Foster dialogue across LLMs
+:::
+
+<details>Context makes outputs relevant (audience, goals, constraints).\
+Iterate & dialogue: polish outputs step by step *and* explore ideas conversationally to co-design.\
+Multiple options surface variety to curate.\
+Personas: steer voice and stance (e.g. "act as a training designer" or use De Bono’s Thinking Hats to shift perspectives).\
+Dialogue across LLMs: not just trying the same prompt, but also having models critique or build on each other’s outputs — a way to surface strengths, gaps, and new angles.</details>
+
+## Over to you: Designing a Session with AI (30 min)
+
+::: incremental
+-   Work with a topic you **know well** but maybe have **never taught**\
+-   Use multiple AI tools - your favourites and new ones\
+-   Goal: explore how AI can support training design\
+-   Two steps:
+    1.  Generate a draft session design\
+    2.  Peer review & compare strategies
+:::
+
+## Step 1: Generate a Session Design (20 min)
+
+::: {style="font-size:0.9em"}
+-   Work individually
+-   Decide on a training format, audience & timeframe
+-   Work with an AI to co-design:
+    -   Learning goals/objectives and outcomes\
+    -   Interactive activity ideas and a timetable
+    -   Presentation outline (e.g., slides in Quarto if you want)\
+-   Try at least two different models, and switch/copy-paste between them
+-   Experiment (e.g. how many constraints) & start over if needed
+:::
+
+## Step 2: Peer Review & Reflection (10 min)
+
+-   Pair up with another participant\
+-   Exchange **prompts + AI outputs**\
+-   Discuss together:
+    -   What worked well in their prompting strategy?\
+    -   What could be improved?\
+    -   How did outputs differ across tools?\
+-   Capture 1–2 insights to share in plenary
+
+::: notes
+Guide discussion toward strategies, not just outputs.\
+Note whether dialogue across LLMs (e.g. one critiquing another’s output) added value.
+:::
+
+## Break
+
+![Photo by <a href="https://unsplash.com/@heck_fotografia?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Cleo Heck</a> on <a href="https://unsplash.com/photos/baby-in-blue-and-white-polka-dot-headband-1-l3ds6xcVI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>](images/clipboard-540900409.png)
+
+## Group Reflection on Design
+
+-   Where was AI **most helpful** in your design process?\
+-   What felt **less useful or misleading**?\
+-   Which prompting strategies gave you the best results?\
+-   Did comparing or combining models add value?\
+-   How might you adapt these techniques in your own work?
+
+::: notes
+Experimentation + critical reflection are key to finding personal best practices.
+:::
+
+# Get feedback / <br> pre-review
+
+## Activity: AI Feedback on Training Materials (20 mins)
+
+::: {style="font-size:0.7em"}
+::: fragment
+-   Pick a set of training materials (e.g. your own, or from the DRA collection)\
+-   Upload or paste into AI tools (e.g., ChatGPT, Gemini, z.ai)\
+:::
+::: fragment
+-   Ask for feedback on aspects such as:
+    -   Factual accuracy\
+    -   Clarity & readability\
+    -   Inclusivity & tone / engagement
+-   *Experiment* with how you prompt
+    -   General review vs specific questions
+    -   Specific roles/thinking hats
+:::
+::: fragment
+-   Identify whether there are any improvements you would make
+:::
+
+<details>
+
+<summary>Example prompts</summary>
+
+-   "Review this training material for **factual accuracy**. Highlight any unclear or possibly incorrect statements."\
+-   "Evaluate the **engagement level** of these activities. How could they be more interactive?"\
+-   "Check this text for **tone and inclusivity**. Point out any phrasing that might exclude or confuse learners."\
+-   "This activity aims to achieve \[INSERT LEARNIGN OUTCOME\]. Assess to what extent it will meet this goal, and suggest 3 ways to improve it."\
+
+</details>
+
+:::
+
+::: notes
+Avoid uploading sensitive/confidential materials to public AIs.\
+Consider experimenting with different models
+:::
+
+## Debrief: Using AI as a Reviewer
+
+-   What kinds of feedback did the AI give you?\
+-   How useful and accurate was it?\
+-   Did different models highlight different issues?\
+-   Where would you still prefer **human peer feedback** over AI?\
+-   How might AI feedback fit into your own training workflow?
+
+::: notes
+Did we get both *surface-level improvements* (clarity, grammar) and *deep content judgments* (accuracy, pedagogy).\
+AI can be useful **first-pass reviewer**: fast, available anytime, but can it replace human expertise - likely not (yet?).
+:::
+
+# AI risks
+
+## Never trust a machine
+
+::: {style="font-size:0.7em"}
+::: incremental
+-   LLMs are trained to provide a helpful and confident answer. Truth is not their (primary) goal.
+    -   Hallucinations happen (confidently wrong answers), especially about references.
+-   Biases are baked in - about social preferences, but also (e.g.) tool use.
+    -   Worst subjects to availability heuristic? (Good empirical question)
+    -   Can overcome some with good prompting, e.g. asking for feedback.
+    -   Human biases are arguably harder to overcome (and audit).
+-   Rarely a secure environment for proprietary data.
+    -   Data you upload may be stored and used for training, especially on free plans.
+    -   Even when you opt out, platform rarely treat data safely - so avoid uploading sensitive data.
+:::
+:::
+
+## Consider ethical concerns
+
+-   LLMs are trained on source material without authors consent - while copyright law is still catching up.
+-   (Closed) LLMs are run by big tech, with exploitation of labour (annotators, content moderators) and energy consumption.
+    -   NB: Water consumption figures are often fake news - though hard to estimate.
+-   Transparency: Are LLMs a tool that should be disclosed? Probably not a bad idea ...
+
+# Some further options
+
+## Further Options: Generating Materials with LLMs
+
+::: {style="font-size:0.7em"}
+-   **Slide decks** → Iterate with LLM to get Markdown outline → Quarto slides\
+-   **Workbooks & handouts** → Draft text in ChatGPT/Gemini, use *Canvas* mode to co-edit
+-   **Quizzes & games**
+    -   Use NotebookLM to generate quizzes *from documents*
+    -   Try using LLMs to generate 'single file HTML' web apps, e.g., quizzes, that are interactive
+-   **Case studies & role plays** → Very helpful for generating character cards and background information
+:::
+
+## Using other AI tools to prepare sessions
+
+::: incremental
+-   <https://gamma.ai> can generate presentations, either with simple prompts or from outlines.
+    -   Results are much better if you generate outline with a state-of-the-art LLM and iterate.
+-   Image generators and *editors* can help, e.g., the new Gemini 2.5 Flash Image Editor
+    -   Have become much better with text, though often best to create text and edit other parts
+    -   <https://napkin.ai> is a new platform to create visuals
+:::
+
+## E.g.. Recolor images for consistency :)
+
+:::: columns
+::: {.column width="40%"}
+![](images/clipboard-3030864297.png)
+
+::: {style="font-size:0.6em"}
+**Gemini Flash 2.5 Image Edit:** *Recolor the blue column headers to match the corresponing rows in the pyramid - from dark blue to red matched based on the names of the stages*
+:::
+:::
+
+::: {.column width="60%"}
+![](images/bloom-blue.png)
+
+![](images/clipboard-294215613.png)
+:::
+:::::
+
+## Using LLMs to aid learning
+
+::: {style="font-size:0.9em"}
+::: incremental
+-   **CustomGPTs**: ChatGPT interfaces with your instructions and your documents.
+    -   Need paid account to create, but can be used with free account.
+    -   Can be used as a tutor - but comes with usual challenges (e.g. hallucinations)
+-   **Learning modes**: ChatGPT, Claude and Gemini each have learning modes (e.g. [Guided Learning](https://blog.google/outreach-initiatives/education/guided-learning/))
+    -   Do not provide answers but rather support in arriving at answers
+    -   Students can be guided there to support learning - or you can see how difficult concepts get explained
+:::
+:::
+
+## Final Reflection - do you have
+
+-   **One takeaway** you’ll apply?
+-   **One risk** you want to remember & remind us of?
+-   **One tool or strategy** you’ll explore further?
+
+# Thanks
+
+![Photo by <a href="https://unsplash.com/@peet818?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Pete Pedroza</a> on <a href="https://unsplash.com/photos/thank-you-text-VyC0YSFRDTU?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>](images/clipboard-1372695880.png)
